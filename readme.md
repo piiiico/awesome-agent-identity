@@ -93,6 +93,7 @@ Things you can install and run. Smaller, faster-moving, often gappy.
 - [openentity](https://www.npmjs.com/package/openentity) - CLI that gives an agent a self-held did:key identifier, a signed Entity Document and a hash-chained record in a public transparency log.
 - [Know Your Agent](https://github.com/RishabhPande/know-your-agent) - Offline Python prototype for Ed25519-signed agent credentials, scoped delegation and credential revocation.
 - [Agent Trust Discovery](https://github.com/agentnameservice/agent-trust-discovery) - Go service that indexes agents from an ANS registry and transparency log and returns a five-dimension trust score with every signal, weight and explanation behind it. In v1 only integrity and identity carry signals; solvency, behavior and safety report 0 until plug-ins are added. MIT. Offline demo runs from fixtures.
+- [@openbuy/merchant](https://www.npmjs.com/package/@openbuy/merchant) - Merchant-side SDK that verifies a buying agent's HTTP Message Signature (Web Bot Auth, Visa Trusted Agent Protocol, Mastercard Agent Pay), applies per-agent spending limits, asks the buyer when needed and signs a receipt for each payment. MIT. ([GitHub](https://github.com/borjasolerme/Openbuy))
 
 ## Reading
 
